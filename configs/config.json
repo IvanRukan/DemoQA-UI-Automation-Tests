@@ -1,0 +1,35 @@
+{
+  "active_browser": "chrome",
+  "browsers": {
+    "chrome": {
+      "incognito": true,
+      "lang": "en-Us",
+      "window": {
+        "maximize": true,
+        "width": 1920,
+        "height": 1080
+      },
+      "page_load_strategy": "normal"
+    },
+    "firefox": {
+      "incognito": true,
+      "lang": "en-Us",
+      "window": {
+        "maximize": false,
+        "width": 1920,
+        "height": 1080
+      },
+      "page_load_strategy": "eager"
+    }
+  },
+  "base_url": "https://demoqa.com/",
+  "wait_timeout": 10,
+  "logging": {
+    "level": "DEBUG",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "file": "logs/test.log"
+  },
+  "generation": {
+    "random_string_length": 10
+  }
+}
